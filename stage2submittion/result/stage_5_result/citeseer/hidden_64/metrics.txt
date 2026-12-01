@@ -1,0 +1,8 @@
+Dataset: citeseer
+Hidden dimension: 64
+Epochs: 200
+Accuracy: 0.6200
+Precision: 0.6165
+Recall: 0.6200
+F1 Score: 0.6120
+Training time: 2.35 seconds

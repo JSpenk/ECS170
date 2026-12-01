@@ -1,0 +1,8 @@
+Dataset: cora
+Hidden dimension: 32
+Epochs: 200
+Accuracy: 0.7914
+Precision: 0.7953
+Recall: 0.7914
+F1 Score: 0.7920
+Training time: 0.92 seconds

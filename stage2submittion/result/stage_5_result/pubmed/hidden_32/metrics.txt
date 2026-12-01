@@ -1,0 +1,8 @@
+Dataset: pubmed
+Hidden dimension: 32
+Epochs: 200
+Accuracy: 0.8250
+Precision: 0.8261
+Recall: 0.8250
+F1 Score: 0.8222
+Training time: 3.75 seconds
